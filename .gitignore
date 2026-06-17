@@ -1,0 +1,28 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+# (keep *.bbl if you want to ship a prebuilt bibliography; otherwise it is regenerated)
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+*.swp
+qrpr-revised.tex
+qrpr-revised.pdf
+source/
+render_contact_sheet.jpg
+README_REVISION.md
+notes/
